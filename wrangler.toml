@@ -1,0 +1,14 @@
+name = "devjobs-api"
+main = "src/index.ts"
+compatibility_date = "2025-10-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "devjobs-db"
+database_id = "b6f94cb4-8b95-4ec8-acbd-b5814f345993"
+migrations_dir = "drizzle"
+
+[vars]
+ENVIRONMENT = "production"
+FRONTEND_URL = "https://devjobs-frontend.eyadabdou862.workers.dev"
+# Set JWT_SECRET in .dev.vars locally and via `wrangler secret put JWT_SECRET` in production
